@@ -1,0 +1,40 @@
+.card{
+    border: 1px solid black;
+    width: 300px;
+    height: 200px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    margin: 23px auto;
+    border-radius: 20px;
+    gap: 30px;
+    background: linear-gradient(120deg , red ,white, yellow);
+    
+}
+.title{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      text-shadow: 2px 2px 2px #ff0000;
+
+}
+.tsx{
+    font-weight: bolder;
+}
+.time{
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: white;
+    color: blue;
+}
+.btn{
+    font-weight: bold;
+    color: white;
+    background-color: rgb(237, 42, 42);
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 3px 9px;
+    width: 120px;
+    text-shadow: 2px 2px 2px #ffd000;
+
+}
